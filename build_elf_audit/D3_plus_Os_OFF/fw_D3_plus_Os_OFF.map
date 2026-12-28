@@ -1,0 +1,700 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+                              C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o (__umulhisi3)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+                              C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o (__udivmodhi4)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                              C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o (__udivmodsi4)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+                              C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o (__do_copy_data)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+                              C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o (__do_clear_bss)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(init_sp.o)
+                              C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o (__init_sp)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o)
+                              C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o (__call_main)
+C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+                              C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o) (exit)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .text          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .data          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .bss           0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .data          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .bss           0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .text.hal_uart_try_getc
+                0x00000000       0x18 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .text          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\swifi.o
+ .data          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\swifi.o
+ .bss           0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\swifi.o
+ .comment       0x00000000       0x13 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\swifi.o
+ .text          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+ .data          0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+ .bss           0x00000000        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(init_sp.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(init_sp.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(init_sp.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o)
+ .text          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00008000         xr
+data             0x00800100         0x00000800         rw!x
+eeprom           0x00810000         0x00000400         rw!x
+fuse             0x00820000         0x00000003         rw!x
+lock             0x00830000         0x00000400         rw!x
+signature        0x00840000         0x00000400         rw!x
+user_signatures  0x00850000         0x00000400         rw!x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+LOAD C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+LOAD C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+LOAD C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\swifi.o
+LOAD C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+START GROUP
+LOAD C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a
+LOAD C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libm.a
+LOAD C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libc.a
+LOAD C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a
+END GROUP
+                [0x00000000]                      __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x00008000]                      __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x00800100]                      __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x00000800]                      __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x00000400]                      __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                      __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                        __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                        __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                        __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000      0xba2
+ *(.vectors)
+ .vectors       0x00000000       0x68 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+                0x00000068                        __progmem_start = .
+ *(.progmem)
+ *(.progmem.*)
+                0x00000068                        __progmem_end = .
+                0x00000001                        ASSERT (((__progmem_start == __progmem_end) || (__progmem_end <= 0x10000)), .progmem section exceeds 0x10000)
+                0x00000068                        . = ALIGN (0x2)
+                0x00000068                        __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000068        0x0 linker stubs
+ *(.trampolines*)
+                0x00000068                        __trampolines_end = .
+                0x00000068                        . = ALIGN (0x2)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000068                        __ctors_start = .
+ *(.ctors)
+                0x00000068                        __ctors_end = .
+                0x00000068                        __dtors_start = .
+ *(.dtors)
+                0x00000068                        __dtors_end = .
+ SORT_BY_NAME(*)(.ctors)
+ SORT_BY_NAME(*)(.dtors)
+ *(.init0)
+ .init0         0x00000068        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00000068                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000068        0x4 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .init2         0x0000006c        0x8 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(init_sp.o)
+                0x0000006c                __init_sp
+ *(.init2)
+ *(.init3)
+ .init3         0x00000074       0x12 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+                0x00000074                stack_paint_init
+ *(.init3)
+ *(.init4)
+ .init4         0x00000086       0x16 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+                0x00000086                __do_copy_data
+ .init4         0x0000009c       0x10 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+                0x0000009c                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000000ac        0x8 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5\libatmega328p.a(call_main.o)
+                0x000000ac                __call_main
+ *(.init9)
+ *(.text)
+ .text          0x000000b4        0x4 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x000000b4                __vector_22
+                0x000000b4                __vector_1
+                0x000000b4                __vector_24
+                0x000000b4                __vector_12
+                0x000000b4                __bad_interrupt
+                0x000000b4                __vector_6
+                0x000000b4                __vector_3
+                0x000000b4                __vector_23
+                0x000000b4                __vector_25
+                0x000000b4                __vector_11
+                0x000000b4                __vector_13
+                0x000000b4                __vector_17
+                0x000000b4                __vector_19
+                0x000000b4                __vector_7
+                0x000000b4                __vector_5
+                0x000000b4                __vector_4
+                0x000000b4                __vector_9
+                0x000000b4                __vector_2
+                0x000000b4                __vector_21
+                0x000000b4                __vector_15
+                0x000000b4                __vector_8
+                0x000000b4                __vector_10
+                0x000000b4                __vector_16
+                0x000000b4                __vector_18
+                0x000000b4                __vector_20
+                0x000000b8                        . = ALIGN (0x2)
+ *(.text.*)
+ .text.parity_u16
+                0x000000b8       0x2c C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text.hamming13_extract
+                0x000000e4       0x60 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text.safe_u8_set
+                0x00000144       0xf2 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text.safe_u8_get.constprop.0
+                0x00000236       0xdc C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text.latch_mem_fault
+                0x00000312       0x7e C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+ .text.ecu_init
+                0x00000390       0x4e C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+                0x00000390                ecu_init
+ .text.ecu_step
+                0x000003de      0x2da C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+                0x000003de                ecu_step
+ .text.ecu_get_pwm_output
+                0x000006b8       0x6c C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+                0x000006b8                ecu_get_pwm_output
+ .text.__vector_14
+                0x00000724       0x30 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000724                __vector_14
+ .text.hal_early_reset_init
+                0x00000754       0x1c C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000754                hal_early_reset_init
+ .text.hal_init
+                0x00000770       0x70 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000770                hal_init
+ .text.hal_wdt_enable
+                0x000007e0       0x16 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x000007e0                hal_wdt_enable
+ .text.hal_wdt_reset
+                0x000007f6        0x4 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x000007f6                hal_wdt_reset
+ .text.hal_tick_10ms_consume
+                0x000007fa       0x10 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x000007fa                hal_tick_10ms_consume
+ .text.hal_prof_start
+                0x0000080a        0x6 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x0000080a                hal_prof_start
+ .text.hal_prof_elapsed_us
+                0x00000810       0x10 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000810                hal_prof_elapsed_us
+ .text.hal_adc_read
+                0x00000820       0x24 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000820                hal_adc_read
+ .text.hal_pwm_set
+                0x00000844       0x30 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000844                hal_pwm_set
+ .text.hal_led_fault_set
+                0x00000874        0xc C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000874                hal_led_fault_set
+ .text.hal_uart_putc
+                0x00000880        0xe C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x00000880                hal_uart_putc
+ .text.hal_uart_puts
+                0x0000088e       0x1a C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x0000088e                hal_uart_puts
+ .text.hal_uart_print_u16
+                0x000008a8       0x86 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x000008a8                hal_uart_print_u16
+ .text.hal_uart_print_hex8
+                0x0000092e       0x38 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                0x0000092e                hal_uart_print_hex8
+ .text.startup.main
+                0x00000966      0x1ae C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+                0x00000966                main
+ .text.libgcc.mul
+                0x00000b14       0x1e C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+                0x00000b14                __umulhisi3
+ .text.libgcc.div
+                0x00000b32       0x28 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+                0x00000b32                __udivmodhi4
+ .text.libgcc.div
+                0x00000b5a       0x44 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x00000b5a                __udivmodsi4
+                0x00000b9e                        . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00000b9e        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+                0x00000b9e                _exit
+                0x00000b9e                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00000b9e        0x4 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+ *(.hightext)
+ *(.hightext*)
+ *(.progmemx)
+ *(.progmemx.*)
+                0x00000ba2                        . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+                0x00000ba2                        _etext = .
+
+.data           0x00800100       0x6c load address 0x00000ba2
+                0x00800100                        PROVIDE (__data_start = .)
+ *(.data)
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.HEX.0  0x00800100       0x11 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .rodata.main.str1.1
+                0x00800111       0x5b C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+ *(.gnu.linkonce.r*)
+                0x0080016c                        . = ALIGN (0x2)
+                0x0080016c                        _edata = .
+                0x0080016c                        PROVIDE (__data_end = .)
+
+.bss            0x0080016c       0x13
+                0x0080016c                        PROVIDE (__bss_start = .)
+ *(.bss)
+ *(.bss*)
+ .bss.g_tick_10ms
+                0x0080016c        0x1 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .bss.g_ms_div  0x0080016d        0x1 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+ .bss.g_ecu     0x0080016e       0x11 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+ *(COMMON)
+                0x0080017f                        PROVIDE (__bss_end = .)
+                0x00000ba2                        __data_load_start = LOADADDR (.data)
+                0x00000c0e                        __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0080017f        0x0
+                [!provide]                        PROVIDE (__noinit_start = .)
+ *(.noinit .noinit.* .gnu.linkonce.n.*)
+                [!provide]                        PROVIDE (__noinit_end = .)
+                0x0080017f                        _end = .
+                [!provide]                        PROVIDE (__heap_start = .)
+                0x00000000                        __flmap_init_label = DEFINED (__flmap_noinit_start)?__flmap_noinit_start:0x0
+                0x00000000                        __flmap = DEFINED (__flmap)?__flmap:0x0
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                        __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x12
+ *(.comment)
+ .comment       0x00000000       0x12 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\ecu_pedal.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\hal_atmega328p.o
+                                 0x13 (size before relaxing)
+ .comment       0x00000012        0x0 C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\main.o
+                                 0x13 (size before relaxing)
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x40 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0xc0
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_aranges
+                0x00000020       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_aranges
+                0x00000040       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_aranges
+                0x00000060       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .debug_aranges
+                0x00000080       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_aranges
+                0x000000a0       0x20 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0x6cc
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x5f4 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_info    0x000005f4       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_info    0x00000618       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_info    0x0000063c       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_info    0x00000660       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .debug_info    0x00000684       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_info    0x000006a8       0x24 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+
+.debug_abbrev   0x00000000      0x61a
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x5a2 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_abbrev  0x000005a2       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_abbrev  0x000005b6       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_abbrev  0x000005ca       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_abbrev  0x000005de       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .debug_abbrev  0x000005f2       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_abbrev  0x00000606       0x14 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+
+.debug_line     0x00000000      0x3d7
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0x1d C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_line    0x0000001d       0x9f C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_line    0x000000bc       0xbd C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_line    0x00000179      0x111 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_line    0x0000028a       0x87 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+ .debug_line    0x00000311       0x75 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_line    0x00000386       0x51 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x272
+ *(.debug_str)
+ .debug_str     0x00000000      0x208 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_str     0x00000208       0x6a C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_str     0x00000272        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+                                 0x6a (size before relaxing)
+ .debug_str     0x00000272        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                                 0x6a (size before relaxing)
+ .debug_str     0x00000272        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+                                 0x6a (size before relaxing)
+ .debug_str     0x00000272        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+                                 0x6a (size before relaxing)
+ .debug_str     0x00000272        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+                                 0x6a (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+                0x00000000       0x5c
+ *(.debug_line_str)
+ .debug_line_str
+                0x00000000       0x5c C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_line_str
+                0x0000005c        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodhi4.o)
+                                 0x5c (size before relaxing)
+ .debug_line_str
+                0x0000005c        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_udivmodsi4.o)
+                                 0x5c (size before relaxing)
+ .debug_line_str
+                0x0000005c        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_copy_data.o)
+                                 0x5c (size before relaxing)
+ .debug_line_str
+                0x0000005c        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_clear_bss.o)
+                                 0x5c (size before relaxing)
+ .debug_line_str
+                0x0000005c        0x0 C:/Users/ST GAMING/AppData/Local/Microsoft/WinGet/Packages/ZakKemble.avr-gcc_Microsoft.Winget.Source_8wekyb3d8bbwe/avr-gcc-16.1.0-x64-windows/bin/../lib/gcc/avr/16.1.0/avr5\libgcc.a(_exit.o)
+                                 0x5c (size before relaxing)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+OUTPUT(C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_elf_audit\D3_plus_Os_OFF\fw_D3_plus_Os_OFF.elf elf32-avr)
+LOAD linker stubs

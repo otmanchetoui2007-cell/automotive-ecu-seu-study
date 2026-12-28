@@ -1,0 +1,670 @@
+
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\build_avr\ecu_D0_plus_Os.o:     file format elf32-avr
+
+
+Disassembly of section .text:
+
+00000000 <ecu_init>:
+
+/* ----------------------------------------------------------------------------
+ * ecu_init : place l'ECU dans un etat connu et sur au demarrage
+ *   (appele une fois au reset ou avant chaque nouveau test SIL sur PC)
+ * ---------------------------------------------------------------------------- */
+void ecu_init(ecu_ctx_t *ctx) {
+   0:	fc 01       	movw	r30, r24
+
+00000002 <.LBB43>:
+typedef struct {
+    volatile uint8_t val; /* Valeur brute stockee en un seul exemplaire       */
+} safe_u8_t;
+
+static inline void safe_u8_set(safe_u8_t *s, uint8_t v) {
+    s->val = v;
+   2:	8f e0       	ldi	r24, 0x0F	; 15
+
+00000004 <.Loc.6>:
+   4:	80 83       	st	Z, r24
+
+00000006 <.LBB45>:
+   6:	11 82       	std	Z+1, r1	; 0x01
+
+00000008 <.LBB47>:
+   8:	12 82       	std	Z+2, r1	; 0x02
+
+0000000a <.LBB49>:
+   a:	13 82       	std	Z+3, r1	; 0x03
+
+0000000c <.LBB51>:
+   c:	14 82       	std	Z+4, r1	; 0x04
+
+0000000e <.LBB53>:
+   e:	15 82       	std	Z+5, r1	; 0x05
+
+00000010 <.LBE53>:
+    safe_u8_set(&ctx->pedal_pct_ch2_corr, 0U);
+    safe_u8_set(&ctx->cmd_pwm, SAFE_PWM_VALUE);
+    safe_u8_set(&ctx->fault_debounce_cnt, 0U);
+    safe_u8_set(&ctx->dtc_flags, DTC_NONE);
+
+    ctx->recovery_ok_cnt   = 0U;
+  10:	16 82       	std	Z+6, r1	; 0x06
+
+00000012 <.Loc.35>:
+    ctx->seu_corrected_cnt = 0U;
+  12:	17 82       	std	Z+7, r1	; 0x07
+  14:	10 86       	std	Z+8, r1	; 0x08
+
+00000016 <.Loc.37>:
+    ctx->seu_detected_cnt  = 0U;
+  16:	11 86       	std	Z+9, r1	; 0x09
+  18:	12 86       	std	Z+10, r1	; 0x0a
+
+0000001a <.Loc.39>:
+}
+  1a:	08 95       	ret
+
+0000001c <ecu_step>:
+ *   1) Audit memoire des variables d'entree (state, debounce, dtc)
+ *   2) Diagnostic electrique et coherence croisee des 2 voies pedale
+ *   3) Execution de la machine a etats (FSM)
+ *   4) Reecriture securisee (rafraichit redondances / bits de parite)
+ * ---------------------------------------------------------------------------- */
+void ecu_step(ecu_ctx_t *ctx, uint16_t adc_ch1, uint16_t adc_ch2_inv) {
+  1c:	af 92       	push	r10
+  1e:	bf 92       	push	r11
+  20:	df 92       	push	r13
+  22:	ef 92       	push	r14
+  24:	ff 92       	push	r15
+  26:	0f 93       	push	r16
+  28:	1f 93       	push	r17
+  2a:	cf 93       	push	r28
+  2c:	df 93       	push	r29
+  2e:	8c 01       	movw	r16, r24
+  30:	5a 01       	movw	r10, r20
+
+00000032 <.LBI104>:
+}
+
+static inline safe_status_t safe_u8_get(safe_u8_t *s, uint8_t *out) {
+    *out = s->val;
+  32:	fc 01       	movw	r30, r24
+  34:	c0 81       	ld	r28, Z
+
+00000036 <.LBB110>:
+  36:	e4 80       	ldd	r14, Z+4	; 0x04
+
+00000038 <.LBB112>:
+  38:	f5 80       	ldd	r15, Z+5	; 0x05
+
+0000003a <.LBE112>:
+           (st == STATE_FAULT) || (st == STATE_RECOVERY);
+  3a:	cf 30       	cpi	r28, 0x0F	; 15
+  3c:	01 f0       	breq	.+0      	; 0x3e <.Loc.65>
+			3c: R_AVR_7_PCREL	.L3
+
+0000003e <.Loc.65>:
+    return (st == STATE_INIT) || (st == STATE_NORMAL) ||
+  3e:	c3 33       	cpi	r28, 0x33	; 51
+  40:	01 f0       	breq	.+0      	; 0x42 <L0^A>
+			40: R_AVR_7_PCREL	L0^A+0x2
+
+00000042 <L0^A>:
+  42:	00 c0       	rjmp	.+0      	; 0x44 <.L3>
+			42: R_AVR_13_PCREL	.L4
+
+00000044 <.L3>:
+
+    /* --- PHASE 2 : Diagnostic physique des 2 capteurs redondants --- */
+    uint8_t input_fault = 0U;
+
+    /* Hors plage electrique (court-circuit GND ou 5V / fil coupe) */
+    if ((adc_ch1 < ADC_FAULT_LOW) || (adc_ch1 > ADC_FAULT_HIGH)) {
+  44:	cb 01       	movw	r24, r22
+
+00000046 <.Loc.71>:
+  46:	88 97       	sbiw	r24, 0x28	; 40
+
+00000048 <.Loc.72>:
+    uint8_t input_fault = 0U;
+  48:	d0 e0       	ldi	r29, 0x00	; 0
+
+0000004a <.Loc.73>:
+    if ((adc_ch1 < ADC_FAULT_LOW) || (adc_ch1 > ADC_FAULT_HIGH)) {
+  4a:	80 3b       	cpi	r24, 0xB0	; 176
+  4c:	93 40       	sbci	r25, 0x03	; 3
+  4e:	00 f0       	brcs	.+0      	; 0x50 <.Loc.74>
+			4e: R_AVR_7_PCREL	.L6
+
+00000050 <.Loc.74>:
+        dtc |= DTC_PEDAL_CH1;
+  50:	68 94       	set
+  52:	f0 f8       	bld	r15, 0
+
+00000054 <.Loc.76>:
+        input_fault = 1U;
+  54:	d1 e0       	ldi	r29, 0x01	; 1
+
+00000056 <.L6>:
+    }
+    if ((adc_ch2_inv < ADC_FAULT_LOW) || (adc_ch2_inv > ADC_FAULT_HIGH)) {
+  56:	c5 01       	movw	r24, r10
+  58:	88 97       	sbiw	r24, 0x28	; 40
+
+0000005a <.Loc.80>:
+  5a:	80 3b       	cpi	r24, 0xB0	; 176
+  5c:	93 40       	sbci	r25, 0x03	; 3
+  5e:	00 f0       	brcs	.+0      	; 0x60 <.Loc.81>
+			5e: R_AVR_7_PCREL	.L8
+
+00000060 <.Loc.81>:
+        dtc |= DTC_PEDAL_CH2;
+  60:	68 94       	set
+  62:	f1 f8       	bld	r15, 1
+
+00000064 <.Loc.83>:
+        input_fault = 1U;
+  64:	d1 e0       	ldi	r29, 0x01	; 1
+
+00000066 <.L8>:
+        return 0U;
+  66:	d1 2c       	mov	r13, r1
+
+00000068 <.Loc.89>:
+    if (adc <= ADC_NOMINAL_MIN) {
+  68:	66 35       	cpi	r22, 0x56	; 86
+  6a:	71 05       	cpc	r23, r1
+  6c:	00 f0       	brcs	.+0      	; 0x6e <.LBB119>
+			6c: R_AVR_7_PCREL	.L9
+
+0000006e <.LBB119>:
+        return 100U;
+  6e:	94 e6       	ldi	r25, 0x64	; 100
+  70:	d9 2e       	mov	r13, r25
+
+00000072 <.Loc.94>:
+    if (adc >= ADC_NOMINAL_MAX) {
+  72:	6a 3a       	cpi	r22, 0xAA	; 170
+  74:	83 e0       	ldi	r24, 0x03	; 3
+  76:	78 07       	cpc	r23, r24
+  78:	00 f4       	brcc	.+0      	; 0x7a <.Loc.95>
+			78: R_AVR_7_PCREL	.L9
+
+0000007a <.Loc.95>:
+    return (uint8_t)(((uint32_t)(adc - ADC_NOMINAL_MIN) * 100U) / ADC_NOMINAL_SPAN);
+  7a:	9b 01       	movw	r18, r22
+  7c:	25 55       	subi	r18, 0x55	; 85
+  7e:	30 40       	sbci	r19, 0x00	; 0
+
+00000080 <.Loc.97>:
+  80:	a4 e6       	ldi	r26, 0x64	; 100
+  82:	b0 e0       	ldi	r27, 0x00	; 0
+  84:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			84: R_AVR_CALL	__umulhisi3
+
+00000088 <.Loc.98>:
+  88:	25 e5       	ldi	r18, 0x55	; 85
+
+0000008a <.Loc.99>:
+  8a:	33 e0       	ldi	r19, 0x03	; 3
+  8c:	40 e0       	ldi	r20, 0x00	; 0
+
+0000008e <.Loc.100>:
+  8e:	50 e0       	ldi	r21, 0x00	; 0
+  90:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			90: R_AVR_CALL	__udivmodsi4
+
+00000094 <.Loc.101>:
+  94:	d2 2e       	mov	r13, r18
+
+00000096 <.L9>:
+        return 0U;
+  96:	20 e0       	ldi	r18, 0x00	; 0
+
+00000098 <.Loc.107>:
+    if (adc <= ADC_NOMINAL_MIN) {
+  98:	86 e5       	ldi	r24, 0x56	; 86
+  9a:	a8 16       	cp	r10, r24
+  9c:	b1 04       	cpc	r11, r1
+  9e:	00 f0       	brcs	.+0      	; 0xa0 <.LBB123>
+			9e: R_AVR_7_PCREL	.L10
+
+000000a0 <.LBB123>:
+        return 100U;
+  a0:	24 e6       	ldi	r18, 0x64	; 100
+
+000000a2 <.Loc.112>:
+    if (adc >= ADC_NOMINAL_MAX) {
+  a2:	8a ea       	ldi	r24, 0xAA	; 170
+  a4:	a8 16       	cp	r10, r24
+  a6:	83 e0       	ldi	r24, 0x03	; 3
+  a8:	b8 06       	cpc	r11, r24
+  aa:	00 f4       	brcc	.+0      	; 0xac <.Loc.113>
+			aa: R_AVR_7_PCREL	.L10
+
+000000ac <.Loc.113>:
+    return (uint8_t)(((uint32_t)(adc - ADC_NOMINAL_MIN) * 100U) / ADC_NOMINAL_SPAN);
+  ac:	95 01       	movw	r18, r10
+  ae:	25 55       	subi	r18, 0x55	; 85
+  b0:	30 40       	sbci	r19, 0x00	; 0
+
+000000b2 <.Loc.115>:
+  b2:	a4 e6       	ldi	r26, 0x64	; 100
+  b4:	b0 e0       	ldi	r27, 0x00	; 0
+  b6:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			b6: R_AVR_CALL	__umulhisi3
+
+000000ba <.Loc.116>:
+  ba:	25 e5       	ldi	r18, 0x55	; 85
+  bc:	33 e0       	ldi	r19, 0x03	; 3
+  be:	40 e0       	ldi	r20, 0x00	; 0
+  c0:	50 e0       	ldi	r21, 0x00	; 0
+  c2:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			c2: R_AVR_CALL	__udivmodsi4
+
+000000c6 <.L10>:
+    }
+
+    /* Conversion en % (CH2 etant cable en inverse, on fait 100 - pct) */
+    uint8_t p1 = adc_to_pct(adc_ch1);
+    uint8_t p2_corr = (uint8_t)(100U - adc_to_pct(adc_ch2_inv));
+  c6:	84 e6       	ldi	r24, 0x64	; 100
+  c8:	82 1b       	sub	r24, r18
+
+000000ca <.LBB125>:
+    s->val = v;
+  ca:	f8 01       	movw	r30, r16
+  cc:	d1 82       	std	Z+1, r13	; 0x01
+
+000000ce <.LBB127>:
+  ce:	82 83       	std	Z+2, r24	; 0x02
+
+000000d0 <.LBE127>:
+    safe_u8_set(&ctx->pedal_pct_ch1, p1);
+    safe_u8_set(&ctx->pedal_pct_ch2_corr, p2_corr);
+
+    /* Controle de plausibilite croisee |p1 - p2_corr| <= PEDAL_MISMATCH_MAX */
+    int16_t diff = (int16_t)p1 - (int16_t)p2_corr;
+  d0:	4d 2d       	mov	r20, r13
+  d2:	50 e0       	ldi	r21, 0x00	; 0
+
+000000d4 <.Loc.133>:
+  d4:	68 2f       	mov	r22, r24
+  d6:	70 e0       	ldi	r23, 0x00	; 0
+
+000000d8 <.Loc.134>:
+    if (diff < 0) {
+  d8:	ed 2d       	mov	r30, r13
+  da:	e8 1b       	sub	r30, r24
+  dc:	ff 0b       	sbc	r31, r31
+  de:	cf 01       	movw	r24, r30
+
+000000e0 <.Loc.135>:
+  e0:	f7 ff       	sbrs	r31, 7
+  e2:	00 c0       	rjmp	.+0      	; 0xe4 <.Loc.135+0x4>
+			e2: R_AVR_13_PCREL	.L12
+  e4:	cb 01       	movw	r24, r22
+  e6:	84 1b       	sub	r24, r20
+  e8:	95 0b       	sbc	r25, r21
+
+000000ea <.L12>:
+        diff = -diff;
+    }
+    if ((uint16_t)diff > PEDAL_MISMATCH_MAX) {
+  ea:	0b 97       	sbiw	r24, 0x0b	; 11
+  ec:	04 f0       	brlt	.+0      	; 0xee <.Loc.137>
+			ec: R_AVR_7_PCREL	.L11
+
+000000ee <.Loc.137>:
+        dtc |= DTC_PEDAL_MISMATCH;
+  ee:	68 94       	set
+  f0:	f2 f8       	bld	r15, 2
+
+000000f2 <.Loc.139>:
+        input_fault = 1U;
+    }
+
+    /* --- PHASE 3 : Machine a etats de surete (PWM=0 par defaut !) --- */
+    uint8_t pwm = SAFE_PWM_VALUE;
+    switch (state) {
+  f2:	c5 35       	cpi	r28, 0x55	; 85
+  f4:	01 f4       	brne	.+0      	; 0xf6 <L0^A>
+			f4: R_AVR_7_PCREL	L0^A+0x2
+
+000000f6 <L0^A>:
+  f6:	00 c0       	rjmp	.+0      	; 0xf8 <L0^A+0x2>
+			f6: R_AVR_13_PCREL	.L28
+  f8:	ca 3a       	cpi	r28, 0xAA	; 170
+  fa:	01 f0       	breq	.+0      	; 0xfc <L0^A+0x6>
+			fa: R_AVR_7_PCREL	.L14
+  fc:	c3 33       	cpi	r28, 0x33	; 51
+  fe:	01 f0       	breq	.+0      	; 0x100 <.L16>
+			fe: R_AVR_7_PCREL	.L15
+
+00000100 <.L16>:
+        case STATE_INIT:
+            if (input_fault) {
+                debounce++;
+ 100:	e3 94       	inc	r14
+
+00000102 <.Loc.144>:
+                if (debounce >= FAULT_DEBOUNCE_CYCLES) {
+ 102:	8e 2d       	mov	r24, r14
+
+00000104 <.Loc.146>:
+    *out = s->val;
+ 104:	cf e0       	ldi	r28, 0x0F	; 15
+
+00000106 <.Loc.147>:
+ 106:	85 30       	cpi	r24, 0x05	; 5
+ 108:	00 f0       	brcs	.+0      	; 0x10a <.L32>
+			108: R_AVR_7_PCREL	.L56
+
+0000010a <.L32>:
+ 10a:	c5 e5       	ldi	r28, 0x55	; 85
+
+0000010c <.L56>:
+                pwm = (uint8_t)(((uint32_t)pct * 255U) / 100U);
+            }
+            break;
+
+        case STATE_FAULT:
+            pwm = SAFE_PWM_VALUE;
+ 10c:	d0 e0       	ldi	r29, 0x00	; 0
+ 10e:	00 c0       	rjmp	.+0      	; 0x110 <.L4>
+			10e: R_AVR_13_PCREL	.L19
+
+00000110 <.L4>:
+    return (st == STATE_INIT) || (st == STATE_NORMAL) ||
+ 110:	c5 35       	cpi	r28, 0x55	; 85
+ 112:	01 f4       	brne	.+0      	; 0x114 <L0^A>
+			112: R_AVR_7_PCREL	L0^A+0x2
+
+00000114 <L0^A>:
+ 114:	00 c0       	rjmp	.+0      	; 0x116 <.Loc.153>
+			114: R_AVR_13_PCREL	.L3
+
+00000116 <.Loc.153>:
+           (st == STATE_FAULT) || (st == STATE_RECOVERY);
+ 116:	ca 3a       	cpi	r28, 0xAA	; 170
+ 118:	01 f4       	brne	.+0      	; 0x11a <L0^A>
+			118: R_AVR_7_PCREL	L0^A+0x2
+
+0000011a <L0^A>:
+ 11a:	00 c0       	rjmp	.+0      	; 0x11c <.LBB132>
+			11a: R_AVR_13_PCREL	.L3
+
+0000011c <.LBB132>:
+ 11c:	85 81       	ldd	r24, Z+5	; 0x05
+
+0000011e <.LBE134>:
+    dtc |= DTC_MEM_SEU;
+ 11e:	80 61       	ori	r24, 0x10	; 16
+
+00000120 <.LBB136>:
+    s->val = v;
+ 120:	85 83       	std	Z+5, r24	; 0x05
+
+00000122 <.LBB138>:
+ 122:	85 e5       	ldi	r24, 0x55	; 85
+
+00000124 <.Loc.177>:
+ 124:	80 83       	st	Z, r24
+
+00000126 <.LBB140>:
+ 126:	13 82       	std	Z+3, r1	; 0x03
+
+00000128 <.LBE140>:
+    ctx->recovery_ok_cnt = 0U;
+ 128:	16 82       	std	Z+6, r1	; 0x06
+
+0000012a <.Loc.186>:
+    ctx->seu_detected_cnt++;
+ 12a:	81 85       	ldd	r24, Z+9	; 0x09
+ 12c:	92 85       	ldd	r25, Z+10	; 0x0a
+ 12e:	01 96       	adiw	r24, 0x01	; 1
+ 130:	81 87       	std	Z+9, r24	; 0x09
+ 132:	92 87       	std	Z+10, r25	; 0x0a
+
+00000134 <.L2>:
+    /* --- PHASE 4 : Sauvegarde protegee des variables modifiees --- */
+    safe_u8_set(&ctx->safety_state, state);
+    safe_u8_set(&ctx->fault_debounce_cnt, debounce);
+    safe_u8_set(&ctx->dtc_flags, dtc);
+    safe_u8_set(&ctx->cmd_pwm, pwm);
+}
+ 134:	df 91       	pop	r29
+ 136:	cf 91       	pop	r28
+ 138:	1f 91       	pop	r17
+ 13a:	0f 91       	pop	r16
+
+0000013c <.Loc.191>:
+ 13c:	ff 90       	pop	r15
+ 13e:	ef 90       	pop	r14
+ 140:	df 90       	pop	r13
+ 142:	bf 90       	pop	r11
+ 144:	af 90       	pop	r10
+
+00000146 <.Loc.192>:
+ 146:	08 95       	ret
+
+00000148 <.L11>:
+    switch (state) {
+ 148:	c5 35       	cpi	r28, 0x55	; 85
+ 14a:	01 f0       	breq	.+0      	; 0x14c <.L11+0x4>
+			14a: R_AVR_7_PCREL	.L13
+ 14c:	ca 3a       	cpi	r28, 0xAA	; 170
+ 14e:	01 f0       	breq	.+0      	; 0x150 <.L11+0x8>
+			14e: R_AVR_7_PCREL	.L17
+ 150:	c3 33       	cpi	r28, 0x33	; 51
+ 152:	01 f0       	breq	.+0      	; 0x154 <.Loc.195>
+			152: R_AVR_7_PCREL	.L18
+
+00000154 <.Loc.195>:
+            if (input_fault) {
+ 154:	d1 11       	cpse	r29, r1
+ 156:	00 c0       	rjmp	.+0      	; 0x158 <.L29>
+			156: R_AVR_13_PCREL	.L16
+
+00000158 <.L29>:
+                debounce = 0U;
+ 158:	e1 2c       	mov	r14, r1
+
+0000015a <.Loc.198>:
+                state = STATE_NORMAL;
+ 15a:	c3 e3       	ldi	r28, 0x33	; 51
+ 15c:	00 c0       	rjmp	.+0      	; 0x15e <.L18>
+			15c: R_AVR_13_PCREL	.L19
+
+0000015e <.L18>:
+            if (input_fault) {
+ 15e:	d0 30       	cpi	r29, 0x00	; 0
+ 160:	01 f0       	breq	.+0      	; 0x162 <.L15>
+			160: R_AVR_7_PCREL	.L20
+
+00000162 <.L15>:
+                debounce++;
+ 162:	e3 94       	inc	r14
+
+00000164 <.Loc.203>:
+                if (debounce >= FAULT_DEBOUNCE_CYCLES) {
+ 164:	8e 2d       	mov	r24, r14
+
+00000166 <.Loc.205>:
+    *out = s->val;
+ 166:	c3 e3       	ldi	r28, 0x33	; 51
+
+00000168 <.Loc.206>:
+ 168:	85 30       	cpi	r24, 0x05	; 5
+ 16a:	00 f0       	brcs	.+0      	; 0x16c <.L14>
+			16a: R_AVR_7_PCREL	.L56
+
+0000016c <.L14>:
+                ctx->recovery_ok_cnt = 0U;
+ 16c:	f8 01       	movw	r30, r16
+ 16e:	16 82       	std	Z+6, r1	; 0x06
+ 170:	00 c0       	rjmp	.+0      	; 0x172 <.L20>
+			170: R_AVR_13_PCREL	.L32
+
+00000172 <.L20>:
+                uint8_t pct = (uint8_t)(((uint16_t)p1 + (uint16_t)p2_corr) / 2U);
+ 172:	9a 01       	movw	r18, r20
+ 174:	26 0f       	add	r18, r22
+ 176:	37 1f       	adc	r19, r23
+
+00000178 <.Loc.215>:
+ 178:	36 95       	lsr	r19
+ 17a:	27 95       	ror	r18
+
+0000017c <.Loc.216>:
+                pwm = (uint8_t)(((uint32_t)pct * 255U) / 100U);
+ 17c:	af ef       	ldi	r26, 0xFF	; 255
+ 17e:	b0 e0       	ldi	r27, 0x00	; 0
+ 180:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			180: R_AVR_CALL	__umulhisi3
+
+00000184 <.Loc.217>:
+ 184:	24 e6       	ldi	r18, 0x64	; 100
+ 186:	30 e0       	ldi	r19, 0x00	; 0
+ 188:	40 e0       	ldi	r20, 0x00	; 0
+ 18a:	0e 94 00 00 	call	0	; 0x0 <ecu_init>
+			18a: R_AVR_CALL	__udivmodsi4
+
+0000018e <.Loc.218>:
+                debounce = 0U;
+ 18e:	e1 2c       	mov	r14, r1
+
+00000190 <.Loc.219>:
+                pwm = (uint8_t)(((uint32_t)pct * 255U) / 100U);
+ 190:	d2 2f       	mov	r29, r18
+
+00000192 <.L19>:
+    s->val = v;
+ 192:	f8 01       	movw	r30, r16
+ 194:	c0 83       	st	Z, r28
+
+00000196 <.LBB146>:
+ 196:	e4 82       	std	Z+4, r14	; 0x04
+
+00000198 <.LBB148>:
+ 198:	f5 82       	std	Z+5, r15	; 0x05
+
+0000019a <.LBB150>:
+ 19a:	d3 83       	std	Z+3, r29	; 0x03
+
+0000019c <.Loc.240>:
+ 19c:	00 c0       	rjmp	.+0      	; 0x19e <.L28>
+			19c: R_AVR_13_PCREL	.L2
+
+0000019e <.L28>:
+    switch (state) {
+ 19e:	d1 e0       	ldi	r29, 0x01	; 1
+
+000001a0 <.L13>:
+            if (!input_fault && ((dtc & DTC_MEM_SEU) == 0U) &&
+ 1a0:	8f 2d       	mov	r24, r15
+ 1a2:	80 71       	andi	r24, 0x10	; 16
+
+000001a4 <.Loc.245>:
+ 1a4:	d8 2b       	or	r29, r24
+ 1a6:	01 f0       	breq	.+0      	; 0x1a8 <L0^A>
+			1a6: R_AVR_7_PCREL	L0^A+0x2
+
+000001a8 <L0^A>:
+ 1a8:	00 c0       	rjmp	.+0      	; 0x1aa <.Loc.246>
+			1a8: R_AVR_13_PCREL	.L32
+
+000001aa <.Loc.246>:
+ 1aa:	8d 2d       	mov	r24, r13
+ 1ac:	86 30       	cpi	r24, 0x06	; 6
+ 1ae:	00 f4       	brcc	.+0      	; 0x1b0 <.Loc.247>
+			1ae: R_AVR_7_PCREL	.L34
+
+000001b0 <.Loc.247>:
+                (p1 <= RECOVERY_MAX_PCT) && (p2_corr <= RECOVERY_MAX_PCT)) {
+ 1b0:	2f 55       	subi	r18, 0x5F	; 95
+ 1b2:	26 30       	cpi	r18, 0x06	; 6
+ 1b4:	00 f4       	brcc	.+0      	; 0x1b6 <.Loc.248>
+			1b4: R_AVR_7_PCREL	.L34
+
+000001b6 <.Loc.248>:
+                ctx->recovery_ok_cnt = 1U;
+ 1b6:	81 e0       	ldi	r24, 0x01	; 1
+ 1b8:	f8 01       	movw	r30, r16
+ 1ba:	86 83       	std	Z+6, r24	; 0x06
+
+000001bc <.Loc.251>:
+                state = STATE_RECOVERY;
+ 1bc:	ca ea       	ldi	r28, 0xAA	; 170
+ 1be:	00 c0       	rjmp	.+0      	; 0x1c0 <.L17>
+			1be: R_AVR_13_PCREL	.L19
+
+000001c0 <.L17>:
+            if (input_fault || (p1 > RECOVERY_MAX_PCT) || (p2_corr > RECOVERY_MAX_PCT)) {
+ 1c0:	d1 11       	cpse	r29, r1
+ 1c2:	00 c0       	rjmp	.+0      	; 0x1c4 <.Loc.255>
+			1c2: R_AVR_13_PCREL	.L14
+
+000001c4 <.Loc.255>:
+ 1c4:	8d 2d       	mov	r24, r13
+ 1c6:	86 30       	cpi	r24, 0x06	; 6
+ 1c8:	00 f4       	brcc	.+0      	; 0x1ca <.Loc.256>
+			1c8: R_AVR_7_PCREL	.L14
+
+000001ca <.Loc.256>:
+ 1ca:	2f 55       	subi	r18, 0x5F	; 95
+ 1cc:	26 30       	cpi	r18, 0x06	; 6
+ 1ce:	00 f4       	brcc	.+0      	; 0x1d0 <.Loc.257>
+			1ce: R_AVR_7_PCREL	.L14
+
+000001d0 <.Loc.257>:
+                ctx->recovery_ok_cnt++;
+ 1d0:	f8 01       	movw	r30, r16
+ 1d2:	86 81       	ldd	r24, Z+6	; 0x06
+ 1d4:	8f 5f       	subi	r24, 0xFF	; 255
+ 1d6:	86 83       	std	Z+6, r24	; 0x06
+
+000001d8 <.Loc.259>:
+                if (ctx->recovery_ok_cnt >= RECOVERY_OK_CYCLES) {
+ 1d8:	84 31       	cpi	r24, 0x14	; 20
+ 1da:	00 f0       	brcs	.+0      	; 0x1dc <.Loc.261>
+			1da: R_AVR_7_PCREL	.L19
+
+000001dc <.Loc.261>:
+                    dtc &= (uint8_t)(~(DTC_PEDAL_CH1 | DTC_PEDAL_CH2 | DTC_PEDAL_MISMATCH));
+ 1dc:	88 ef       	ldi	r24, 0xF8	; 248
+ 1de:	f8 22       	and	r15, r24
+
+000001e0 <.Loc.263>:
+                    debounce = 0U;
+ 1e0:	00 c0       	rjmp	.+0      	; 0x1e2 <.L34>
+			1e0: R_AVR_13_PCREL	.L29
+
+000001e2 <.L34>:
+    *out = s->val;
+ 1e2:	c5 e5       	ldi	r28, 0x55	; 85
+
+000001e4 <.Loc.267>:
+ 1e4:	00 c0       	rjmp	.+0      	; 0x1e6 <ecu_get_pwm_output>
+			1e4: R_AVR_13_PCREL	.L19
+
+000001e6 <ecu_get_pwm_output>:
+ 1e6:	fc 01       	movw	r30, r24
+ 1e8:	83 81       	ldd	r24, Z+3	; 0x03
+
+000001ea <.LBE153>:
+    }
+    if (st == SAFE_CORRECTED) {
+        ctx->seu_corrected_cnt++;
+    }
+
+    *pwm_out = pwm;
+ 1ea:	fb 01       	movw	r30, r22
+
+000001ec <.Loc.280>:
+ 1ec:	80 83       	st	Z, r24
+
+000001ee <.Loc.281>:
+    return st;
+ 1ee:	80 e0       	ldi	r24, 0x00	; 0
+ 1f0:	90 e0       	ldi	r25, 0x00	; 0
+ 1f2:	08 95       	ret

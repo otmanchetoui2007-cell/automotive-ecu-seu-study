@@ -1,0 +1,4 @@
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\include/protection_macros.h:113:29:safe_u8_get	2	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\core\ecu_pedal.c:72:6:ecu_init	2	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\core\ecu_pedal.c:92:6:ecu_step	21	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\core\ecu_pedal.c:216:15:ecu_get_pwm_output	9	static

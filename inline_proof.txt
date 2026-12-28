@@ -1,0 +1,12 @@
+=== D1 -O2 === 
+firmware/core/ecu_pedal.c:63:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:62:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:61:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:49:28: optimized:  Inlining safe_u8_get/2 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:221:9: optimized:  Inlined latch_mem_fault/29 into ecu_get_pwm_output/8 which now has time 12.025000 and size 21, net change of +10.
+firmware/core/ecu_pedal.c:102:9: optimized:  Inlined latch_mem_fault/5 into ecu_step/7 which now has time 48.438982 and size 132, net change of -10.
+=== D2 -Os === 
+firmware/core/ecu_pedal.c:63:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:62:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:61:5: optimized:  Inlining safe_u8_set/1 into latch_mem_fault/5.
+firmware/core/ecu_pedal.c:102:9: optimized:  Inlined latch_mem_fault/5 into ecu_step/7 which now has time 110.410900 and size 155, net change of +0.

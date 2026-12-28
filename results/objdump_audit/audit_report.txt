@@ -1,0 +1,233 @@
+================================================================================
+RAPPORT D'AUDIT BINAIRE AUTOMATISE V2 (AVR-SIZE / AVR-NM / AVR-OBJDUMP)
+Cible : ATmega328P (ecu_pedal.c et swifi.c)
+================================================================================
+
+1) VERDICT PROTECTIONS & INLINING (24 objets ecu_*.o)
+----------------------------------------------------------------------------------------
+Cfg  Opt |  text insns fn | init step  pwm  oth | Prot     FSM   | Scope
+----------------------------------------------------------------------------------------
+D0   O0  |  1542   740  8 |  124  822  146  450 | BASELINE PASS  | ecu_get_pwm_output (inline)
+D0   Os  |   468   228  3 |   26  428   14    0 | BASELINE CHECK | ecu_get_pwm_output (inline)
+D0   O2  |  1042   513  3 |   26 1002   14    0 | BASELINE CHECK | ecu_get_pwm_output (inline)
+D0+  O0  |  1544   741  8 |  124  824  146  450 | BASELINE PASS  | ecu_get_pwm_output (inline)
+D0+  Os  |   500   244  3 |   28  458   14    0 | BASELINE PASS  | ecu_get_pwm_output (inline)
+D0+  O2  |  1038   511  3 |   28  996   14    0 | BASELINE PASS  | ecu_get_pwm_output (inline)
+D1   O0  |  1600   769  8 |  124  822  146  508 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D1   Os  |   682   333  4 |   40  548   44   50 | PASS     CHECK | ecu_get_pwm_output (inline)
+D1   O2  |  1180   582  3 |   40 1050   90    0 | PASS     CHECK | ecu_get_pwm_output (inline)
+D1+  O0  |  1602   770  8 |  124  824  146  508 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D1+  Os  |   710   347  4 |   44  572   44   50 | PASS     PASS  | ecu_get_pwm_output (inline)
+D1+  O2  |  1210   597  3 |   44 1076   90    0 | PASS     PASS  | ecu_get_pwm_output (inline)
+D2   O0  |  1670   804  8 |  124  822  146  578 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D2   Os  |   848   413  4 |   50  672   76   50 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D2   O2  |  1078   531  3 |   50  958   70    0 | PASS     CHECK | ecu_get_pwm_output (inline)
+D2+  O0  |  1672   805  8 |  124  824  146  578 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D2+  Os  |   904   440  5 |   52  632   76  144 | PASS     PASS  | ecu_get_pwm_output + safe_u8_get
+D2+  O2  |  1094   539  3 |   52  972   70    0 | PASS     PASS  | ecu_get_pwm_output (inline)
+D3   O0  |  2774  1342 11 |  124  822  146 1682 | PASS     PASS  | ecu_get_pwm_output + hamming13_encode+hamming13_extract+safe_u8_get
+D3   Os  |  1610   769  9 |   52  716  108  734 | PASS     PASS  | ecu_get_pwm_output + hamming13_encode+hamming13_extract+safe_u8_get.constprop.0
+D3   O2  |  2606  1262  6 |   38 1254  104 1210 | PASS     PASS  | ecu_get_pwm_output + hamming13_encode+safe_u8_get.constprop.0
+D3+  O0  |  2776  1343 11 |  124  824  146 1682 | PASS     PASS  | ecu_get_pwm_output + hamming13_encode+hamming13_extract+safe_u8_get
+D3+  Os  |  1644   782  8 |   78  730  108  728 | PASS     PASS  | ecu_get_pwm_output + hamming13_extract+safe_u8_get.constprop.0
+D3+  O2  |  2606  1262  6 |   42 1250  104 1210 | PASS     PASS  | ecu_get_pwm_output + hamming13_encode+safe_u8_get.constprop.0
+
+2) VERIFICATION EMPREINTE SWIFI (ON vs OFF)
+----------------------------------------------------------------------------------------
+swifi_D3_plus_ON_Os.o      text=466 o  data=0 o  bss=0 o  syms=4 (brut=214)  insns=230  -> INFO
+    Fonctions : swifi_get_target_ptr, swifi_inject_double_bit, swifi_inject_mask, swifi_inject_seu
+swifi_D3_plus_ON_O2.o      text=518 o  data=0 o  bss=0 o  syms=4 (brut=301)  insns=259  -> INFO
+    Fonctions : swifi_get_target_ptr, swifi_inject_double_bit, swifi_inject_mask, swifi_inject_seu
+swifi_D3_plus_OFF_Os.o     text=  0 o  data=0 o  bss=0 o  syms=0 (brut=0)  insns=0  -> PASS
+swifi_D3_plus_OFF_O2.o     text=  0 o  data=0 o  bss=0 o  syms=0 (brut=0)  insns=0  -> PASS
+
+3) ANALYSE DETAILLEE EN -O2 (preuves assembleur)
+----------------------------------------------------------------------------------------
+
+[D0 -O2] text=1042 o | insns=513 (step=493, scope=7) | BASELINE | FSM=CHECK
+  Details : Aucune redondance attendue (reference D0)
+  FSM cpi : 0xAA   (FSM ldi : 0x55,0xAA)
+
+[D0+ -O2] text=1038 o | insns=511 (step=490, scope=7) | BASELINE | FSM=PASS
+  Details : Aucune redondance attendue (reference D0)
+  FSM cpi : 0x0F,0x33,0x55,0xAA   (FSM ldi : 0x0F,0x33,0x55,0xAA)
+  Extrait instructions cles :
+  --- ecu_step (etats Hamming D+) ---
+  003e: cpi r17, 0x0F
+  0042: cpi r17, 0x33
+  0046: cpi r17, 0x55
+  004a: cpi r17, 0xAA
+  00b8: cpi r17, 0x55
+  00c0: cpi r17, 0xAA
+  00e0: cpi r22, 0xAA
+  012c: cpi r22, 0xAA
+  01e0: cpi r17, 0x55
+  01e4: cpi r17, 0xAA
+  01ea: cpi r17, 0x33
+  021e: cpi r17, 0x55
+
+[D1 -O2] text=1180 o | insns=582 (step=517, scope=45) | PASS | FSM=CHECK
+  Details : scope_insns=45 ld=6 eor=2 com=1 xor_ff=True alt_inv=True fault_path=True
+  FSM cpi : 0xAA   (FSM ldi : 0x55,0xAA)
+  Extrait instructions cles :
+  0444: ldd r25, Z+6
+  0446: ldd r24, Z+7
+  0448: eor r24, r25
+  044e: cpi r24, 0xFF
+  045a: ldd r24, Z+10
+  045c: ldd r25, Z+11
+  045e: eor r25, r24
+  0460: cpi r25, 0xFF
+  0468: com r25
+  047e: ldd r24, Z+15
+  0480: ldd r25, Z+16
+
+[D1+ -O2] text=1210 o | insns=597 (step=530, scope=45) | PASS | FSM=PASS
+  Details : scope_insns=45 ld=6 eor=2 com=1 xor_ff=True alt_inv=True fault_path=True
+  FSM cpi : 0x0F,0x33,0x55,0xAA   (FSM ldi : 0x0F,0x33,0x55,0xAA)
+  Extrait instructions cles :
+  0462: ldd r25, Z+6
+  0464: ldd r24, Z+7
+  0466: eor r24, r25
+  046c: cpi r24, 0xFF
+  0478: ldd r24, Z+10
+  047a: ldd r25, Z+11
+  047c: eor r25, r24
+  047e: cpi r25, 0xFF
+  0486: com r25
+  049c: ldd r24, Z+15
+  049e: ldd r25, Z+16
+  --- ecu_step (etats Hamming D+) ---
+  0078: cpi r17, 0x0F
+  007c: cpi r17, 0x33
+  0080: cpi r17, 0x55
+  0084: cpi r17, 0xAA
+  014a: cpi r22, 0xAA
+  01d8: cpi r17, 0x55
+  01de: cpi r17, 0xAA
+  01e4: cpi r17, 0x33
+  0210: cpi r22, 0xAA
+  0278: cpi r17, 0x55
+  027e: cpi r17, 0xAA
+  0282: cpi r17, 0x33
+
+[D2 -O2] text=1078 o | insns=531 (step=471, scope=35) | PASS | FSM=CHECK
+  Details : scope_insns=35 ld=5 st=7 and=2 or=2 cp=2 vote=True scrub_writes=True
+  FSM cpi : 0xAA   (FSM ldi : 0x55,0xAA)
+  Extrait instructions cles :
+  03f2: ldd r24, Z+9
+  03f4: ldd r19, Z+10
+  03f6: ldd r18, Z+11
+  03fa: or r25, r18
+  03fc: and r25, r19
+  0400: and r20, r18
+  0402: or r25, r20
+  0408: cp r24, r18
+  040c: std Z+9, r25
+  040e: std Z+10, r25
+  0410: std Z+11, r25
+  0412: ldd r18, Z+19
+  0414: ldd r19, Z+20
+  041a: std Z+19, r18
+  041c: std Z+20, r19
+  0424: st Z, r25
+
+[D2+ -O2] text=1094 o | insns=539 (step=478, scope=35) | PASS | FSM=PASS
+  Details : scope_insns=35 ld=5 st=7 and=2 or=2 cp=2 vote=True scrub_writes=True
+  FSM cpi : 0x0F,0x33,0x55,0xAA   (FSM ldi : 0x33,0x55,0xAA)
+  Extrait instructions cles :
+  0402: ldd r24, Z+9
+  0404: ldd r19, Z+10
+  0406: ldd r18, Z+11
+  040a: or r25, r18
+  040c: and r25, r19
+  0410: and r20, r18
+  0412: or r25, r20
+  0418: cp r24, r18
+  041c: std Z+9, r25
+  041e: std Z+10, r25
+  0420: std Z+11, r25
+  0422: ldd r18, Z+19
+  0424: ldd r19, Z+20
+  042a: std Z+19, r18
+  042c: std Z+20, r19
+  0434: st Z, r25
+  --- ecu_step (etats Hamming D+) ---
+  00aa: cpi r17, 0x0F
+  00ae: cpi r17, 0x33
+  00b2: cpi r17, 0x55
+  00b6: cpi r17, 0xAA
+  010a: cpi r17, 0x0F
+  0160: cpi r17, 0x55
+  0192: cpi r22, 0xAA
+  01e2: cpi r22, 0xAA
+  0288: cpi r17, 0x55
+  028e: cpi r17, 0xAA
+  0294: cpi r17, 0x33
+  02d2: cpi r17, 0x33
+
+[D3 -O2] text=2606 o | insns=1262 (step=590, scope=601) | PASS | FSM=PASS
+  Details : scope_insns=601 andi_0xE0=False cpi_0x20=True masks(8)=0x05,0x06,0x08,0x0F,0x55,0x66,0x78,0x80 eor=118 st=11 fault_path=True
+  FSM cpi : -   (FSM ldi : 0x55,0xAA)
+  Extrait instructions cles :
+  09e0: std Y+1, r1
+  09fe: st Z, r24
+  0a1e: std Z+13, r24
+  0a20: std Z+14, r25
+  0a26: call 0   [R_AVR_CALL:latch_mem_fault]
+  0006: eor r18, r18
+  0022: eor r1, r1
+  0034: eor r1, r1
+  0048: eor r1, r1
+  0054: andi r20, 0x0F
+  0074: andi r24, 0x55
+  0076: andi r25, 0x05
+  0078: eor r24, r25
+  0080: andi r20, 0x0F
+  0082: eor r20, r21
+  0084: andi r21, 0x0F
+  0086: eor r20, r21
+  0088: eor r24, r20
+
+[D3+ -O2] text=2606 o | insns=1262 (step=588, scope=601) | PASS | FSM=PASS
+  Details : scope_insns=601 andi_0xE0=False cpi_0x20=True masks(8)=0x05,0x06,0x08,0x0F,0x55,0x66,0x78,0x80 eor=118 st=11 fault_path=True
+  FSM cpi : 0x0F,0x33,0x55,0xAA   (FSM ldi : 0x33,0x55,0xAA)
+  Extrait instructions cles :
+  09e0: std Y+1, r1
+  09fe: st Z, r24
+  0a1e: std Z+13, r24
+  0a20: std Z+14, r25
+  0a26: call 0   [R_AVR_CALL:latch_mem_fault]
+  0006: eor r18, r18
+  0022: eor r1, r1
+  0034: eor r1, r1
+  0048: eor r1, r1
+  0054: andi r20, 0x0F
+  0074: andi r24, 0x55
+  0076: andi r25, 0x05
+  0078: eor r24, r25
+  0080: andi r20, 0x0F
+  0082: eor r20, r21
+  0084: andi r21, 0x0F
+  0086: eor r20, r21
+  0088: eor r24, r20
+  --- ecu_step (etats Hamming D+) ---
+  055c: cpi r18, 0x0F
+  0560: cpi r18, 0x33
+  0564: cpi r18, 0x55
+  0568: cpi r18, 0xAA
+  0608: cpi r24, 0x55
+  060e: cpi r24, 0xAA
+  0728: cpi r24, 0x55
+  072e: cpi r24, 0xAA
+  0734: cpi r24, 0x33
+  0806: cpi r24, 0x55
+  080a: cpi r24, 0xAA
+  0810: cpi r24, 0x33
+
+4) POURQUOI D2 (-O2) EST PLUS COMPACT QUE D1 (-O2) ?
+----------------------------------------------------------------------------------------
+  D1 : total=1180 o (init=40, step=1050, pwm=90, oth=0)
+  D2 : total=1078 o (init=50, step=958, pwm=70, oth=0)  delta=-102 o
+  D1+: total=1210 o (init=44, step=1076, pwm=90, oth=0)
+  D2+: total=1094 o (init=52, step=972, pwm=70, oth=0)  delta=-116 o

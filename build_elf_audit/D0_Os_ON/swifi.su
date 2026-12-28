@@ -1,0 +1,4 @@
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\swifi\swifi.c:24:19:swifi_get_target_ptr	2	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\swifi\swifi.c:63:16:swifi_inject_seu	7	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\swifi\swifi.c:94:16:swifi_inject_mask	7	static
+C:\Users\ST GAMING\Desktop\automotive-ecu-seu-study\firmware\swifi\swifi.c:121:16:swifi_inject_double_bit	9	static
